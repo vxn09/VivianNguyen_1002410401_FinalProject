@@ -16,5 +16,12 @@
 - Tool/model & version: ChatGPT-6
 - What I asked for: How to clean up my volcano plot code 
 - Snippet of prompt(s): want to clean up this volcano plot code and make sure that it is correct
-- What I changed before committing: I made sure the I pathed the correct files, adjusted the amount of genes to show on the graph, deleted the additional column of "NS", and cleaned up some of the annotations to fit my project. 
-- How I verified correctness (tests, sample data): I first ran the original code with some corrections just to see how the plot would look like, then I cross reference the code that was generated (it was mostly the same, just wanted it to be on theme with my project and make the code easier to look at). 
+- What I changed before committing: I made sure the I pathed the correct files, adjusted the amount of genes to show on the graph, deleted the additional column of "NS" (but did end up keeping it after), and cleaned up some of the annotations to fit my project. I did also changed the original long labels of "Down + Up FDR<{:.2g}, LFC≤-{})" to simply "Downregulated Genes and Upregulated Genes". 
+- How I verified correctness (tests, sample data): I first ran the original code with some corrections just to see how the plot would look like, then I cross reference the code that was generated (it was mostly the same, just wanted it to be on theme with my project and make the code easier to look at). Then I tested it out one more time but instead of 12 genes plotted, I reduced the number to 5 genes that will be plotted. 
+
+- # AI Use Log
+- Tool/model & version: ChatGPT-6
+- What I asked for: How to prevent data from overlapping
+- Snippet of prompt(s): i don't want the overlap is there a way i can fix that
+- What I changed before committing: I deleted the original code that was there for the labeling of the volcano plot, didn't change how the plot would appear, such as the colors of upregulated and downregulated genes (I kept that the same)
+- How I verified correctness (tests, sample data): I tested the code with 3, 5, and 10 data points for Upregulated and Downregulated genes to see if the code would be consistent. There was no overlap and the points were clearly labeled. 
