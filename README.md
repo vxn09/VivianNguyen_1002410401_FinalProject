@@ -9,6 +9,6 @@ Research Question: How does _Helicobacter pylori_ infection in human host cells 
 
 Dataset Used: NCBI:GEO Gastric epithelial cells infected with Helicobacter pylori for 24 hours, with accession ID GSE295523 
 
-Tools and Packages: Python, R, DESeq2
+Tools and Packages: Python, R, DESeq2, Volcano Plots, and Heat Maps
 
-Repository Contents: ai_usage.md file, Colab notebook with all the code for the project.
+Repository Contents: ai_usage.md file, Colab notebook with all the code for the project. 
