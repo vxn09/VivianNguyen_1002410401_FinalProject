@@ -24,4 +24,4 @@
 - What I asked for: How to prevent data from overlapping
 - Snippet of prompt(s): i don't want the overlap is there a way i can fix that
 - What I changed before committing: I deleted the original code that was there for the labeling of the volcano plot, didn't change how the plot would appear, such as the colors of upregulated and downregulated genes (I kept that the same)
-- How I verified correctness (tests, sample data): I tested the code with 3, 5, and 10 data points for Upregulated and Downregulated genes to see if the code would be consistent. There was no overlap and the points were clearly labeled. 
+- How I verified correctness (tests, sample data): I tested the code with 3, 5, and 10 data points for Upregulated and Downregulated genes to see if the code would be consistent. There was no overlap and the points were clearly labeled for the 3 and 5 points, but for 10 there was slight overlap. I will not be using the 10 data points plot.  
